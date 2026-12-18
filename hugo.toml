@@ -147,6 +147,12 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
   docs = "surfaces/application/#the-tray"
   blurb = "A menu-bar or notification-area icon with menus, submenus and checkboxes: `NSStatusItem`, `Shell_NotifyIcon`, `StatusNotifierItem` over DBus. No build tag; `ErrNoBackend` where there is none."
 [[params.modules]]
+  name = "notch"
+  layer = "surface"
+  tag = "v0.1.0"
+  docs = "surfaces/application/#the-notch"
+  blurb = "The MacBook notch as a view-model: an ear (icon and short text) on each side, notifications and menus, shared with other applications through the notchd daemon. `Unavailable` with a reason on any other OS or when notchd is not running; never a hang."
+[[params.modules]]
   name = "webcanvas"
   layer = "surface"
   tag = "v0.9.0"
