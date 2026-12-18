@@ -210,7 +210,7 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
 [[params.modules]]
   name = "notchterm"
   layer = "app"
-  tag = "v0.1.0"
+  tag = "v0.1.1"
   docs = "modules/"
   blurb = "A Quake-style drop-down terminal that hangs under the MacBook notch: a global hotkey slides it down, a shell runs in a pty behind the pure-Go `vt` emulator, and it is drawn with AppKit reached from Go alone (purego, no cgo). Ad-hoc signed, drag-to-install `.dmg` on each release; macOS only."
 
