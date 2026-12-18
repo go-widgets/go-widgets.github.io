@@ -207,6 +207,13 @@ disableKinds = ["taxonomy", "term", "RSS", "sitemap", "404"]
   docs = "modules/"
   blurb = "A desktop shell — dock, launcher, application menu, file grid, notifications — composed from go-freedesktop and go-widgets, from one source natively and in wasmdesk."
 
+[[params.modules]]
+  name = "notchterm"
+  layer = "app"
+  tag = "v0.1.0"
+  docs = "modules/"
+  blurb = "A Quake-style drop-down terminal that hangs under the MacBook notch: a global hotkey slides it down, a shell runs in a pty behind the pure-Go `vt` emulator, and it is drawn with AppKit reached from Go alone (purego, no cgo). Ad-hoc signed, drag-to-install `.dmg` on each release; macOS only."
+
 # The surfaces, one card each in "Where it paints". "how" is what reaches the
 # screen on that surface, from the back-end's own code.
 [[params.surfaces]]
